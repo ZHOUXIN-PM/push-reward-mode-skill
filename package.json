@@ -1,0 +1,14 @@
+{
+  "name": "push-reward-mode",
+  "version": "1.0.0",
+  "description": "推三返一裂变模式设计引擎 — 微视角集团·周昕老师出品",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node tests/run.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

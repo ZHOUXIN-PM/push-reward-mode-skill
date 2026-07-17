@@ -1,0 +1,64 @@
+{
+  "mode_name": "推三返一+两级代理（标准模式）",
+  "price": 998,
+  "cost_ratio": 0.1,
+  "push_rewards": [200, 300, 498],
+  "agent_levels": [
+    {
+      "name": "合伙人",
+      "fee": 19800,
+      "nominal_per_order": 150,
+      "direct_push_rate": 0.3,
+      "peer_reward": 15,
+      "upgrade_market": "直推20个VIP（可选：团队80-100人）",
+      "gift_value_multiple": 10
+    },
+    {
+      "name": "分公司",
+      "fee": 49800,
+      "nominal_per_order": 280,
+      "direct_push_rate": 0.35,
+      "peer_reward": 20,
+      "upgrade_market": "直推/培养5个合伙人（可选：团队20个合伙人）",
+      "gift_value_multiple": 10
+    }
+  ],
+  "team_performance_bonus": {
+    "enabled": true,
+    "pool_rate": 0.15,
+    "period": "quarter",
+    "tiers": [
+      { "min": 30000, "rate": 0.05 },
+      { "min": 60000, "rate": 0.07 },
+      { "min": 90000, "rate": 0.09 },
+      { "min": 120000, "rate": 0.11 },
+      { "min": 150000, "rate": 0.13 }
+    ],
+    "note": "入口单不计业绩；计入=门槛费+单品复购，按公司回款口径；15万以上满档15%"
+  },
+  "dividend_pool": {
+    "per_order": 50,
+    "cycle_orders": 10000,
+    "flat_ratio": 0.3,
+    "weighted_ratio": 0.7,
+    "eligible_level": "分公司"
+  },
+  "hidden_level": {
+    "enabled": true,
+    "name": "股东",
+    "bets": [
+      { "target": 5000000, "extra_profit_share": 0.05 },
+      { "target": 10000000, "extra_profit_share": 0.1 }
+    ],
+    "fail_action": "降级收回身份"
+  },
+  "growth_model": {
+    "initial_orders": 50,
+    "monthly_growth": 1.35,
+    "max_monthly_orders": 5000,
+    "orders_per_agent": [50, 200],
+    "dividend_share": 0.4,
+    "profit_target": 10000000,
+    "forecast_max_months": 600
+  }
+}
